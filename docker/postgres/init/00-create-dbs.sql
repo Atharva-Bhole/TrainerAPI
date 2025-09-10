@@ -1,0 +1,5 @@
+CREATE DATABASE auth_user;
+CREATE DATABASE course;
+CREATE DATABASE schedule;
+CREATE DATABASE enrollment;
+CREATE DATABASE timetable;
